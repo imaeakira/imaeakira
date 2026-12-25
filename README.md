@@ -7,6 +7,8 @@
 
 Links: [LinkedIn](https://www.linkedin.com/in/akira-imae/) / [Kaggle](https://www.kaggle.com/imaeakira)
 
-仕事・Kaggle・個人のプロジェクトのコードは、どれも非公開のリポジトリにあるため、ここには出ていません（Kaggle の解法は writeup で公開しています）。
+個人のプロジェクト：[マンカラ・ベーシックの全局面の解析と練習サイト](https://github.com/imaeakira/mancala-basic-solved)
+
+仕事・Kaggle・そのほかの個人のプロジェクトのコードは、非公開のリポジトリにあるため、ここには出ていません（Kaggle の解法は writeup で公開しています）。
 
 Skills: Python / 機械学習・生成AI（LLM）/ データ分析 / Docker / HTML・CSS
